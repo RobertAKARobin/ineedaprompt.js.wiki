@@ -90,3 +90,34 @@ describe('An item', ()=>{
 	})
 })
 ```
+
+```
+require('mocha')
+
+describe('A prompt', ()=>{
+	xit('is made of objects and descriptions')
+})
+
+describe('An object', ()=>{
+	xit('is zero or more adjectives followed by one noun')
+	describe('followed by two or more objects', ()=>{
+		xit('should end with ","')
+	})
+	describe('followed by another object', ()=>{
+		xit('should end with "and"')
+	})
+	describe('followed by a description', ()=>{
+		xit('should end with "who is" unless preceded by one or more objects')
+	})
+})
+
+describe('A verb', ()=>{
+	xit('must not come between an adjective and a noun')
+})
+
+describe('An action', ()=>{
+	describe('not followed by an object', ()=>{
+		xit('must not end with a preposition')
+	})
+})
+```
