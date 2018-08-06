@@ -36,3 +36,57 @@ Valid
 	adj* noun
 	verb* adj* noun
 ```
+
+
+```
+
+describe('A prompt', ()=>{
+	xit('is made of objects')
+})
+
+describe('A object', ()=>{
+	describe('that is a "subject"', ()=>{
+		xit('contains one noun')
+		xit('does not contain a verb')
+		xit('ends with a noun or location')
+	})
+	describe('that is a "description"', ()=>{
+		xit('does not contain a noun')
+	})
+	xit('must end with a noun or verb')
+	describe('containing two items', ()=>{
+		xit('is delimited with "and"')
+	})
+	describe('containing three or more items', ()=>{
+		xit('is delimited with a comma between all but the last 2 items')
+		xit('is delimited with an Oxford comma between the last 2 items')
+	})
+})
+
+describe('A description', ()=>{
+	xit('does not contain a noun or a verb')
+})
+
+describe('An item', ()=>{
+	xit('has a "type" of object, action, or description')
+	describe('that is an object', ()=>{
+		xit('contains any number of adjectives followed by a noun')
+		xit('begins with "a" if the first word does not start with a vowel')
+		xit('begins with "an" if the first word starts with a vowel')
+	})
+	describe('that is an action', ()=>{
+		xit('contains any number of adverbs followed by a verb')
+	})
+	describe('that is a description', ()=>{
+		xit('contains any number of adjectives or adverbs followed by one or no locations')
+		xit('converts the adverbs to adjectives by stripping the "-ly" ending')
+	})
+	describe('containing two words of the same part of speech', ()=>{
+		xit('delimits the words with "and"')
+	})
+	describe('containing three or more words of the same part of speech', ()=>{
+		xit('delimits all but the last 2 words with a comma')
+		xit('delimits the last 2 words with an Oxford comma')
+	})
+})
+```
